@@ -47,6 +47,7 @@ y(\tau)     &= C x(\tau) + v(\tau).
 [Bayesian Filtering and Smoothing](https://users.aalto.fi/~ssarkka/#books), Simo Särkkä. A book that focuses on Bayesian methods for state space models, recommended.  
 [Hidden Markov Models](https://bactra.org/notebooks/hmms.html), Shalizi's notes on HMMs.    
 [The Unreasonable Difficulty of Time Series Forecasting](https://suzyahyah.github.io/machine%20learning/2026/06/27/trouble-with-time-series.html)
+[Introduction to State Space Models](https://huggingface.co/blog/lbourdois/get-on-the-ssm-train) A blog post that discusses the difficulties of time series forecasting and the benefits of using state space models.
 
 ###### Other Topics
 
@@ -54,5 +55,8 @@ y(\tau)     &= C x(\tau) + v(\tau).
 [Laplace approximated Gaussian process state-space models](https://proceedings.mlr.press/v180/lindinger22a.html), Lindinger *et al*. Using a GP for non-linear SSMs but inference is done via the Laplace approximation.  
 [Neural Ordinary Differential Equations](https://arxiv.org/abs/1806.07366), Chen *et al*. Using a neural network to model the dynamics of a system.  
 [Probabilistic Recurrent State-Space Models](https://proceedings.mlr.press/v80/doerr18a/doerr18a.pdf).  
-[Variational learning for Switching State Space Models](https://www.cs.utoronto.ca/~hinton/absps/switch.pdf), Ghahramani & Hinton.   
+[Variational learning for Switching State Space Models](https://www.cs.utoronto.ca/~hinton/absps/switch.pdf), Ghahramani & Hinton.  
+[Kalman filtering with state constraints: a survey of linear and nonlinear algorithms](https://digital-library.theiet.org/doi/10.1049/iet-cta.2009.0032), D. Simon on how to apply constraints to the state space model.  
+[Applications of the Kalman Filter in Physical Processes: A Review](https://www.mdpi.com/2076-3417/16/10/4649), review of Kalman filtering in physics applications.  
+[State-space models’ dirty little secrets: even simple linear Gaussian models can have estimation problems](https://www.nature.com/articles/srep26677), A. Auger-Méthé *et al*. A paper that discusses the difficulties of estimating parameters in state space models.  
 
