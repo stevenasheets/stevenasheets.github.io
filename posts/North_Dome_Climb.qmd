@@ -1,0 +1,42 @@
+---
+title: "South Face, North Dome, Yosemite"
+format: html
+author: "Steven"
+date: "2026-10-11"
+categories: [hiking, climbing, yosemite]
+---
+
+<style>
+figcaption {
+  text-align: center;
+}
+</style>
+
+
+For many years I've wanted to climb North Dome in Yosemite. Usually my partners are put off by the approach, or in the case of Crest Jewel, a desire not to climb 1000 ft of slab climbing. Neither long approaches nor slab climbing are a particular deterrent for me. My friend Ben fortunately enjoys long approaches (but not slab climbing) so he was the ideal partner to attempt the 5.8 South Face route on North Dome.  
+
+Ben, having a brand new daughter, was in no condition to approach the climb from Royal Arches so we opted for the Highway 120 approach from Porcupine Flat. The approach is fairly mellow with a loss of 1400 ft of elevation over 4.3 miles to where you get close to the summit of North Dome. Another mile or so of hiking around the west side of the dome gets you to the base of the climb. This part is fairly bushwacky and requires some route finding. Also, the large amount of bear scat here means you should be careful of startling our furry friends. 
+
+![Looking down the South Face of North Dome](figs/northdome.jpg){width="75%"}
+
+I led the first pitch which was a 5.6 slab to a lieback corner. This pitch was a bit runout and also a fun start to the day. From the ground it looks like a 40 ft runout to the lieback corner but I found a few places to place gear along the way. 
+
+Ben took the second pitch and did exactly what Mountain Project suggests you not do. He climbed to a nest of off-route slings and attempted to turn the steep corner here. After realizing his mistake Ben downclimbed to the correct line and did the tricky (and sandbagged) 5.7 technical crux to get back on route. The rest of the pitch was cruiser hands to a belay. 
+
+![Sweet view of Half Dome](figs/halfdome.jpg){width="75%"}
+
+The third pitch I led and was a gem, a hand to finger crack with the "psychological" crux slab traverse at the top. To me the slab traverse felt mellow and I just walked over to the ledge belay. On the fourth pitch Ben led a 5.7 chimney to a long 5.7 lieback. It was very good climbing but Ben was a bit tired and I took over leading from the fifth pitch on.
+
+The fith pitch I thought the technical crux of the route. It started with a tight 5.7 chimney and from there was mostly slick liebacking up a corner. For me, the single hardest moves on the route were on this pitch and involved the slick liebacks right after the chimney. It eases up a bit after the initial lieback section but the climbing is still somewhat sustained. Unfortunately, this climb has an unpleasant hanging belay if you are not smart enough to conserve gear and link it into the next pitch. My recommendation is definitely to do the linkup, your feet will think you for it. To make the link easier an extra #4 camalot, #3 camalot, or midsize pieces would be helpful. 
+
+The sixth pitch was supposedly 5.8 but felt no different from the proceeding 5.7 pitch. The tricky part was the crack was partially filled with grass making some handholds a bit more scarce. The seventh pitch was our last pitch and begins with more slab climbing before the angle kicks back to 4th class. I found going up and placing gear above the belay and then going hard left made the slab mellow. 
+
+We summited the Dome at dusk and got to enjoy some beautiful views of the Valley and Half Dome. The descent was in the dark but we made it back to the car without incident, though tired.
+
+Overall, this was a great climb and I would recommend it. The grades were a bit old school but nothing too crazy, some reports had people spooked by the slab climbing but I found it fun and mellow. The views are great through and I'm somewhat interested in checking the other routes on the Dome. 
+
+
+
+
+
+
