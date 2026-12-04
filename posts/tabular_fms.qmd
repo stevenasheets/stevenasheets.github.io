@@ -1,0 +1,41 @@
+---
+title: "Tabular foundation models"
+format: html
+author: "Steven"
+date: "2026-12-01"
+categories: [Machine Learning, Science, Statistics]
+---
+
+Using prior data fitted networks to perform amortized bayesian inference on tabular datasets.
+
+I admit, after playing with these models a lot recently I still haven't developed a solid intuition for how they work. 
+I don't see much gains from performing continual pretraining on domain specific data. They also seem to underperform on Bayesian optimization compared to reports I see in the literature. 
+
+
+
+Blog posts, introductory:  
+[Prior data fitted networks](https://mattlanders.net/prior-data-fitted-network.html) Matt Landers. A blog post that introduces the idea of PFNs and their application to tabular data.  
+[PFNs to do bayesian inference](https://arashkhoeini.github.io/posts/pfn/) Arash Khoeini. A good blog post that introduces the idea of PFNs and their application to bayesian inference.
+
+Papers, models:    
+[Transformers can do Bayesian Inference](https://arxiv.org/abs/2112.10510), Muller et al. Introduces PFNs.    
+[Accurate predictions on small data with a tabular foundation model](https://www.nature.com/articles/s41586-024-08328-6), Hollman et al. TabPFN original paper. Not fully open sourced.    
+[TabICL: A Tabular Foundation Model for In-Context Learning on Large Data](https://arxiv.org/abs/2502.05564), An open source TFM model with training code. [TabICLv2](https://arxiv.org/abs/2602.11139).  
+[TabDPT: Scaling Tabular Foundation Models on Real Data](https://arxiv.org/abs/2410.18164), Ma et al, TabDPT is a TFM only trained on real data. Also open sourced.  
+[Kumo TFM](https://arxiv.org/abs/2611.23001), Kumo is NVIDIA's TFM offering. Works well but unfornately not open sourced.  
+
+Papers, other:    
+[Understanding the Surprising Generalization Properties of Tabular Foundation Models](https://arxiv.org/abs/2608.17957), N. Shaheen et al. Tries to understnad what kind of training data makes a TFM generalize well.  
+[Beyond IID: How General Are Tabular Foundation Models, Really?](https://arxiv.org/abs/2606.30410), L. Purucker et al.  
+[EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference](https://arxiv.org/abs/2612.04473), S. Braun et al. considers aleatoric and epistemic uncertainty in TFMs.  
+
+
+Papers, applications:  
+[Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery](https://arxiv.org/abs/2611.12491), K. Floge et al.  
+[GIT-BO: High-Dimensional Bayesian Optimization with Tabular Foundation Models](https://arxiv.org/abs/2505.20685), R. Yu et al.  
+
+
+Transformers in general:  
+[Shalizi on transformers, attention](https://bactra.org/notebooks/nn-attention-and-transformers.html), good overview from a statistician.  
+
+
