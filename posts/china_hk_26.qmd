@@ -1,0 +1,45 @@
+---
+title: "Hong Kong and Nanjing, Nov. 2026"
+format: html
+author: "Steven"
+date: "2026-11-20"
+categories: [travel, China, Hong Kong]
+---
+
+<style>
+figcaption {
+  text-align: center;
+}
+</style>
+
+
+![Padoga from Nanjing's wall](figs/china/padoga_rs.jpg){width="75%"}
+
+This November I had the opportunity to visit Hong Kong and Nanjing. I've previously visited China in 2024 but I've never been to Hong Kong. These are my impressions from the trip.
+
+Hong Kong is a very interesting city with the combination of eastern and western cultures and is surrounded by beatiful natural scenery. My girlfriend spent a decade living in HK so she acted as tour guide. We visited her campus Chinese University of Hong Kong, and toured around the islands meeting her friends from her days working in finance there. We stayed in a hotel on the Kowloon waterfront, which was ideal for going on morning runs along the harbor.
+
+![Hong Kong apartment complexes](figs/china/hk_apartments_rs.jpg){width="75%"}
+
+Hiking the Dragon's Back trail was a nice outdoors excursion. From here you can see the South China Sea and the city skyline. The proximity to the ocean and mountains makes HK somewhat like San Francisco but with a more tropical climate. Personally, I favor the scenery of HK over SF but prefer SF's weather. 
+
+The food is also a highlight of the Hong Kong trip. I really enjoyed the 茶餐廳, or Hong Kong-style cafes, and the Cantonese bbq. Maybe it's because I'm unsophisticated but I prefered the cafes to the Michelin-starred restaurent we visited even if the latter had amazing views of Victoria Harbour. 
+
+![Hong Kong boats on the harbor](figs/china/hk_fishing_boat_rs.jpg){width="75%"}
+
+Nanjing was a good experience. We did a lot of the tourist activities, including visiting the Sun Yat-sen Mausoleum, the Ming Xiaoling Mausoleum, the Taiping Palace, and the Nanjing Museum. We also did a day trip to Ma'anshan to visit [Caishi Rock](https://en.wikipedia.org/wiki/Caishi_Rock) and hike the surronding hills. The food was also excellent, I probably devoured a couple of ducks by myself over our stay.
+
+![Nanjing historical couple](figs/china/historical_couple_rs.jpg){width="75%"}
+
+My girlfriend took me to visit her high school in Nanjing. Parents in China describe school as an arms-race with students trying to get an edge over each other. In the Nanjing high school we visited I observed some of the English and math classees. The students were far ahead in language instruction and the math I encountered as a student. When University of California students increasingly need [remedial math courses](https://www.forbes.com/sites/annaesakismith/2025/12/11/uc-san-diego-finds-one-in-eight-freshmen-lack-high-school-math-skills/) it made me feel a bit embarrassed about our education system. It seems like there's certainly a better balance between the all-consuming Chinese focus on academics and the US system that fails to prepare students for college.
+
+Nanjing and Hong Kong both feel safe. I only encountered one or two panhandlers, no homeless people, and the subways were clean and safe. 
+
+![Nanjing man selling checkens and singing karoake](figs/china/chicken_man_rs.jpg){width="75%"}
+
+Both cities seem inexpensive outside of housing but likely for different reasons. In mainland China the whole supply chain is built on cheap labor. In Hong Kong the labor is more expensive but low taxes, subsidization, and high volume tends to keep prices low. Real estate in Nanjing was more expensive than I expected (like $1.5 million USD for a new 1200 sq. ft. apartment in a nice neighborhood) but substantially cheaper than Hong Kong ($1.5 millioon may get you a 600 sq. ft apartment).  Everyone seemed to agree the economy in mainland China wasn't doing well and was hard for young people.  
+
+![Ma'anshan park on the Yangtze River](figs/china/maanshan_rs.jpg){width="75%"}
+
+
+
